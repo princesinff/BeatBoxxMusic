@@ -6,7 +6,7 @@
 #   docker compose down              stop
 #
 # Songs are downloaded to ./downloads and cookies are read from
-# ./HasiiMusic/cookies on the server, so they stay when the container is rebuilt.
+# ./BeatBoxxMusic/cookies on the server, so they stay when the container is rebuilt.
 services:
   hasii:
     build: .
@@ -15,5 +15,5 @@ services:
     env_file:
       - .env
     volumes:
-      - ./HasiiMusic/cookies:/app/HasiiMusic/cookies
+      - ./BeatBoxxMusic/cookies:/app/BeatBoxxMusic/cookies
       - ./downloads:/app/downloads

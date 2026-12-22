@@ -8,7 +8,7 @@
 .env
 *.session
 *.session-journal
-HasiiMusic/cookies/*.txt
+BeatBoxxMusic/cookies/*.txt
 
 # Virtual Environments
 venv/
@@ -40,12 +40,12 @@ COMPARISON.md
 CHECKLIST.md
 
 # Project-Specific Ignored Files
-HasiiMusic/plugins/playback/radio.py
+BeatBoxxMusic/plugins/playback/radio.py
 ffmpeg
 
 # Study Materials
 study_roadmap.md
 
 .agents
-HasiiMusicStudy/
+BeatBoxxMusicStudy/
 

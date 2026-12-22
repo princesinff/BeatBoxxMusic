@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🎵 ˹ʜᴀꜱɪɪ ꭙ ᴍᴜꜱɪᴄ˼
+# 🎵 ˹BeatBoxxMusic˼
 ### A Modern Telegram Music Bot for High-Quality Voice Chat Streaming
 
 <br>
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-![Repo Views](https://komarev.com/ghpvc/?username=hazindu-HasiiMusicBot&label=Repo%20views&color=0e75b6&style=for-the-badge)
+![Repo Views](https://komarev.com/ghpvc/?username=hazindu-prince-music&label=Repo%20views&color=0e75b6&style=for-the-badge)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
 [![Telegram Support](https://img.shields.io/badge/Telegram-Support-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hasindu_Lakshan)
 
@@ -23,7 +23,7 @@ Delivering fast, reliable and high-quality audio streaming directly to Telegram 
 
 # 📖 About
 
-**˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼** is a powerful and modern Telegram music bot built for seamless voice chat streaming. It enables users to play music directly in Telegram voice chats using YouTube links, search queries, and live radio stations while offering administrators complete control over playback. Designed with performance, stability, and simplicity in mind, the project combines modern asynchronous technologies to provide a fast, reliable, and highly customizable music streaming experience. Whether you're hosting a small community or managing a large Telegram group, Hasii Music is built to deliver consistent performance with minimal configuration.
+**˹BeatBoxxMusic˼** is a powerful and modern Telegram music bot built for seamless voice chat streaming. It enables users to play music directly in Telegram voice chats using YouTube links, search queries, and live radio stations while offering administrators complete control over playback. Designed with performance, stability, and simplicity in mind, the project combines modern asynchronous technologies to provide a fast, reliable, and highly customizable music streaming experience. Whether you're hosting a small community or managing a large Telegram group, Hasii Music is built to deliver consistent performance with minimal configuration.
 
 ---
 
@@ -130,7 +130,7 @@ Configure the bot entirely through environment variables without modifying the s
 
 # 📋 Requirements
 
-Before deploying **˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼**, ensure your system meets the following requirements.
+Before deploying **˹BeatBoxxMusic˼**, ensure your system meets the following requirements.
 
 | Software | Version |
 |-----------|---------|
@@ -160,13 +160,13 @@ curl -fsSL https://deno.land/x/install/install.sh | sh
 Clone the repository.
 
 ```bash
-git clone https://github.com/hazindu/HasiiMusicBot.git
+git clone https://github.com/hazindu/prince-music.git
 ```
 
 Move into the project directory.
 
 ```bash
-cd HasiiMusicBot
+cd prince-music
 ```
 
 Install the required dependencies.
@@ -274,13 +274,13 @@ ONEGRAB_API_KEY=key1 key2 key3 key4
 Clone the repository.
 
 ```bash
-git clone https://github.com/hazindu/HasiiMusicBot.git
+git clone https://github.com/hazindu/prince-music.git
 ```
 
 Enter the project directory.
 
 ```bash
-cd HasiiMusicBot
+cd prince-music
 ```
 
 Install Python dependencies.
@@ -319,8 +319,8 @@ curl -fsSL https://get.docker.com | sh
 **2. Get the code and create your `.env`.**
 
 ```bash
-git clone https://github.com/hazindu/HasiiMusicBot.git
-cd HasiiMusicBot
+git clone https://github.com/hazindu/prince-music.git
+cd prince-music
 cp sample.env .env
 nano .env
 ```
@@ -354,10 +354,10 @@ Look for `Bot started successfully` in the log. `Ctrl+C` only stops watching; th
 | Remove old, unused images | `docker image prune -f` |
 
 ### What stays on the server
-Downloaded songs (`downloads/`) and cookies (`HasiiMusic/cookies/`) are kept on the server and reused after a rebuild, so songs you played before are not downloaded again. Your `.env` stays too. If you use the radio, put your `radio.py` in `HasiiMusic/plugins/playback/` before you build.
+Downloaded songs (`downloads/`) and cookies (`BeatBoxxMusic/cookies/`) are kept on the server and reused after a rebuild, so songs you played before are not downloaded again. Your `.env` stays too. If you use the radio, put your `radio.py` in `BeatBoxxMusic/plugins/playback/` before you build.
 
 ### Moving from tmux to Docker
-Stop the old bot first (`tmux kill-session -t HasiiMusic`). Two copies on the same Telegram sessions will fight each other.
+Stop the old bot first (`tmux kill-session -t BeatBoxxMusic`). Two copies on the same Telegram sessions will fight each other.
 
 ---
 
@@ -367,7 +367,7 @@ Stop the old bot first (`tmux kill-session -t HasiiMusic`). Two copies on the sa
 
 Setup, once:
 
-1. Finish the Docker steps above on the server, with the repo in `~/HasiiMusicBot` and a working `.env`.
+1. Finish the Docker steps above on the server, with the repo in `~/prince-music` and a working `.env`.
 2. In the GitHub repo open **Settings → Environments → production** and add these secrets: `HOST`, `USERNAME`, `PASSWORD`, `PORT` (your server's SSH details).
 3. Push to `main`. The deploy shows up in the **Actions** tab.
 
@@ -420,8 +420,8 @@ Setup, once:
 # 📂 Project Structure
 
 ```text
-HasiiMusicBot/
-├── HasiiMusic/
+prince-music/
+├── BeatBoxxMusic/
 │   ├── __init__.py
 │   ├── __main__.py
 │   ├── cookies/
@@ -447,7 +447,7 @@ HasiiMusicBot/
 
 Contributions are welcome and greatly appreciated.
 
-Whether you're fixing bugs, improving documentation, optimizing performance, or adding new features, your contributions help make **˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼** better for everyone.
+Whether you're fixing bugs, improving documentation, optimizing performance, or adding new features, your contributions help make **˹BeatBoxxMusic˼** better for everyone.
 
 Please read the [CONTRIBUTING.md](CONTRIBUTING.md) guide before opening an issue or submitting a pull request.
 
@@ -461,7 +461,7 @@ Feel free to reach out through the following platforms.
 
 | Platform | Link |
 |----------|------|
-| 💻 GitHub Repository | https://github.com/hazindu/HasiiMusicBot |
+| 💻 GitHub Repository | https://github.com/hazindu/prince-music |
 | 📢 Telegram Channel | https://t.me/TheInfinityAI |
 | 💬 Telegram Support | https://t.me/Hasindu_Lakshan |
 
@@ -498,7 +498,7 @@ For more information, see the [LICENSE](LICENSE) file.
 
 ## ⭐ Support the Project
 
-If you find **˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼** useful, consider giving this repository a ⭐ on GitHub.
+If you find **˹BeatBoxxMusic˼** useful, consider giving this repository a ⭐ on GitHub.
 
 Your support helps increase the project's visibility and encourages future development.
 

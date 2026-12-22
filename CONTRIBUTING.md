@@ -1,6 +1,6 @@
-# Contributing to ˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼
+# Contributing to ˹BeatBoxxMusic˼
 
-First of all, thank you for your interest in contributing to **HasiiMusicBot**! ❤️
+First of all, thank you for your interest in contributing to **prince-music**! ❤️
 
 Whether you're reporting bugs, suggesting new features, improving documentation, or submitting code, every contribution helps make this project better for the entire community.
 
@@ -67,7 +67,7 @@ When reporting a bug, include:
 
 ## Request a Feature
 
-Have an idea that could improve **HasiiMusicBot**?
+Have an idea that could improve **prince-music**?
 
 Open a Feature Request and include:
 
@@ -91,9 +91,9 @@ Fork the repository to your GitHub account.
 ### 2. Clone Your Fork
 
 ```bash
-git clone https://github.com/<your-username>/HasiiMusicBot.git
+git clone https://github.com/<your-username>/prince-music.git
 
-cd HasiiMusicBot
+cd prince-music
 ```
 
 ### 3. Create a New Branch
@@ -163,9 +163,9 @@ Install the following before contributing:
 Clone the repository.
 
 ```bash
-git clone https://github.com/hazindu/HasiiMusicBot.git
+git clone https://github.com/hazindu/prince-music.git
 
-cd HasiiMusicBot
+cd prince-music
 ```
 
 Install dependencies.
@@ -191,7 +191,7 @@ bash start
 or
 
 ```bash
-python3 -m HasiiMusic
+python3 -m BeatBoxxMusic
 ```
 
 ---
@@ -279,7 +279,7 @@ Before submitting your Pull Request, ensure that:
 
 # ❤️ Thank You
 
-Thank you for taking the time to contribute to **˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼**.
+Thank you for taking the time to contribute to **˹BeatBoxxMusic˼**.
 
 Every bug report, feature request, documentation improvement, and pull request helps make this project better for everyone.
 

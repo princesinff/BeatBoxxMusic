@@ -1,4 +1,4 @@
-# 📁 ˹ʜᴀꜱɪɪ ᴍᴜꜱɪᴄ˼ Project Structure
+# 📁 ˹BeatBoxxMusic˼ Project Structure
 
 This document provides a comprehensive overview of the project structure, explaining the purpose of each folder and key files.
 
@@ -46,11 +46,11 @@ This document provides a comprehensive overview of the project structure, explai
 
 ---
 
-## 📦 HasiiMusic/ - Main Application Package
+## 📦 BeatBoxxMusic/ - Main Application Package
 
 The core bot application containing all functionality.
 
-### 🔧 HasiiMusic/core/ - Core Components
+### 🔧 BeatBoxxMusic/core/ - Core Components
 
 Contains the fundamental building blocks of the bot.
 
@@ -75,7 +75,7 @@ Contains the fundamental building blocks of the bot.
 
 ---
 
-### 🔌 HasiiMusic/plugins/ - Command Handlers
+### 🔌 BeatBoxxMusic/plugins/ - Command Handlers
 
 All bot commands and event handlers, organized by category.
 
@@ -185,7 +185,7 @@ All bot commands and event handlers, organized by category.
 
 ---
 
-### 🛠️ HasiiMusic/helpers/ - Helper Functions
+### 🛠️ BeatBoxxMusic/helpers/ - Helper Functions
 
 Utility functions used throughout the bot.
 
@@ -206,7 +206,7 @@ Utility functions used throughout the bot.
 
 ---
 
-### 🌍 HasiiMusic/locales/ - Message Strings
+### 🌍 BeatBoxxMusic/locales/ - Message Strings
 
 Bot message strings in JSON format.
 
@@ -227,7 +227,7 @@ Bot message strings in JSON format.
 
 ---
 
-### 🍪 HasiiMusic/cookies/ - YouTube Cookies
+### 🍪 BeatBoxxMusic/cookies/ - YouTube Cookies
 
 Storage for YouTube authentication cookies.
 
@@ -237,7 +237,7 @@ Storage for YouTube authentication cookies.
 
 ---
 
-### 🚀 HasiiMusic/**main**.py - Entry Point
+### 🚀 BeatBoxxMusic/**main**.py - Entry Point
 
 Main application entry point that:
 
@@ -251,13 +251,13 @@ Main application entry point that:
 
 ---
 
-### 📦 HasiiMusic/**init**.py - Package Initialization
+### 📦 BeatBoxxMusic/**init**.py - Package Initialization
 
 Initializes and exports core components:
 
 ```python
-from HasiiMusic.core import app, userbot, tune, db, yt, logger
-from HasiiMusic import config
+from BeatBoxxMusic.core import app, userbot, tune, db, yt, logger
+from BeatBoxxMusic import config
 ```
 
 Makes core objects accessible throughout the application.
@@ -308,7 +308,7 @@ User action →
 ### Complete Project Tree
 
 ```
-HasiiMusicBot/
+prince-music/
 │
 ├── 📄 Configuration & Setup
 │   ├── .env                      # Environment variables (sensitive - not committed)
@@ -330,7 +330,7 @@ HasiiMusicBot/
 │   ├── CREDITS.md                # Project credits and acknowledgments
 │   └── study_roadmap.md          # Developer roadmap
 │
-└── 📦 HasiiMusic/                # Main application package
+└── 📦 BeatBoxxMusic/                # Main application package
     │
     ├── __init__.py               # Package initialization
     ├── __main__.py               # Application entry point
@@ -444,14 +444,14 @@ HasiiMusicBot/
 **Core imports:**
 
 ```python
-from HasiiMusic import app, userbot, tune, db, config, logger
+from BeatBoxxMusic import app, userbot, tune, db, config, logger
 ```
 
 **Helper imports:**
 
 ```python
-from HasiiMusic.helpers import buttons, thumb, utils
-from HasiiMusic.helpers import is_admin, Queue, Track
+from BeatBoxxMusic.helpers import buttons, thumb, utils
+from BeatBoxxMusic.helpers import is_admin, Queue, Track
 ```
 
 **Plugin imports:**

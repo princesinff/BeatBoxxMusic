@@ -2,7 +2,7 @@
 
 ## 🚨 Reporting a Vulnerability
 
-We take the security of **HasiiMusicBot** seriously. We appreciate your efforts to responsibly disclose any security vulnerabilities you find.
+We take the security of **prince-music** seriously. We appreciate your efforts to responsibly disclose any security vulnerabilities you find.
 
 If you discover a security vulnerability within this project, please report it immediately and privately. **Please DO NOT open a public GitHub issue.**
 
@@ -30,7 +30,7 @@ To report a vulnerability, please contact the project maintainer directly on Tel
 
 ## 📋 Supported Versions
 
-To ensure you have the latest security patches and features, we strongly recommend running the latest stable release of **HasiiMusicBot**.
+To ensure you have the latest security patches and features, we strongly recommend running the latest stable release of **prince-music**.
 
 Security updates will generally be provided for the following versions:
 
@@ -45,7 +45,7 @@ Security updates will generally be provided for the following versions:
 
 ## 🛡️ Security Best Practices for Deployment
 
-As **HasiiMusicBot** is a self-hosted Telegram bot, users are responsible for implementing critical security practices:
+As **prince-music** is a self-hosted Telegram bot, users are responsible for implementing critical security practices:
 
 ### 🔐 Credential Protection
 

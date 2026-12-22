@@ -7,7 +7,7 @@ venv/
 cache/
 downloads/
 __pycache__/
-HasiiMusic/cookies/*.txt
+BeatBoxxMusic/cookies/*.txt
 *.session
 *.session-journal
 .git/

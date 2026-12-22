@@ -20,8 +20,11 @@ class Config:
 
         # BOT CONFIGURATION
         self.BOT_TOKEN: str = getenv("BOT_TOKEN", "")
+        self.BOT_DISPLAY_NAME: str = getenv("BOT_DISPLAY_NAME", "BeatBoxxMusic")
         self.LOGGER_ID: int = int(getenv("LOGGER_ID", "0"))
         self.OWNER_ID: int = int(getenv("OWNER_ID", "0"))
+        self.CHANNEL_ID: int = int(getenv("CHANNEL_ID", "-1003885772282"))
+        self.GROUP_ID: int = int(getenv("GROUP_ID", "-1004411017568"))
 
         # DATABASE CONFIGURATION
         self.MONGO_URL: str = getenv("MONGO_DB_URI", "")
@@ -46,8 +49,9 @@ class Config:
 
         # SUPPORT LINKS
         self.SUPPORT_CHANNEL: str = getenv(
-            "SUPPORT_CHANNEL", "https://t.me/hasiimusic")
-        self.SUPPORT_CHAT: str = getenv("SUPPORT_CHAT", "https://t.me/TheInfinityAI")
+            "SUPPORT_CHANNEL", "https://t.me/CYBERSECURITY_ERA")
+        self.SUPPORT_CHAT: str = getenv(
+            "SUPPORT_CHAT", "https://t.me/+TR-nE44OB6IxMTg1")
 
         # EXCLUDED CHATS
         self.EXCLUDED_CHATS: List[int] = self._parse_excluded_chats()
@@ -82,7 +86,7 @@ class Config:
         self.PING_IMG: str = getenv(
             "PING_IMG", "https://files.catbox.moe/djilyq.png")    # Ping command image
         self.START_IMG: str = getenv(
-            "START_IMG", "https://files.catbox.moe/7jihmf.png")  # Start command image
+            "START_IMG", "https://files.catbox.moe/cteuxa.jpg")  # Reference repo start image
         self.RADIO_IMG: str = getenv(
             "RADIO_IMG", "https://files.catbox.moe/t03fzk.png")    # Radio command image
 

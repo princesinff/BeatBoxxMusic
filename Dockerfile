@@ -2,6 +2,11 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
+# Railway runs this service as a long-lived worker. Keep logs visible and
+# prevent Python from writing bytecode into the runtime image.
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
 # Install system dependencies (ffmpeg, curl, unzip, git) and deno
 RUN apt-get update -y \
     && apt-get install -y --no-install-recommends ffmpeg curl unzip git \
@@ -19,5 +24,5 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy project
 COPY . .
 
-# Default command uses the repo `start` script
-CMD ["bash", "start"]
+# Default command uses the repository worker entrypoint.
+CMD ["python3", "-m", "BeatBoxxMusic"]
