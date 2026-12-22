@@ -220,7 +220,7 @@ class Inline:
                 [
                     self.ikb(
                         text=lang["source"],
-                        url="https://github.com/princesinff/prince-music",
+                        url="https://t.me/PrinceCodez",
                     )
                 ]
             ]
